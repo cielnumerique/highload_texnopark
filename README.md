@@ -281,7 +281,7 @@ TLS завершается на публичном ALB [17], далее испо
 
 ## 10. Схема проекта
 
-![Схема проекта](10-project-schema.png)
+[![Схема проекта](10-project-schema.png)](10-project-schema.svg)
 
 Используем **Front proxy** — вход через ALB, **Database per service** — данные принадлежат сервису-владельцу, **API Composition** — сбор ответа из нескольких сервисов [18].
 
